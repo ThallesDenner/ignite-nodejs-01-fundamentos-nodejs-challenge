@@ -10,7 +10,9 @@
 
 ## 💻 Projeto
 
-challenge-ignite-nodejs-01-fundamentos-nodejs
+Esse projeto é referente ao desafio do módulo de Fundamentos na Formação de Node.js.
+
+Essa API em Node.js realiza o gerenciamento completo de tarefas (CRUD). As funcionalidades essenciais incluem a criação, listagem com filtros por título e descrição, atualização, remoção e a marcação de tarefas como concluídas. O principal diferencial do projeto é a implementação de uma rotina de importação de tarefas em massa a partir de um arquivo CSV, utilizando a biblioteca ⁠[csv-parse](https://github.com/adaltas/node-csv).
 
 ## 📝 Licença
 
